@@ -9,7 +9,8 @@ In that spirit, each issue should be created once and only once directly on the 
 ## Reporting
 To generate the report, we use the `snowdrop-bot`. The bot is responsible for collecting:
 
-- Github Issues- Pull requests 
+- Github Issues
+- Pull requests (Pull requests not linked to issues are still expected to work)
 - JIRA tickets
 
 ## Dashboard
